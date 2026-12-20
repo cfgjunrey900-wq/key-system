@@ -1,0 +1,7 @@
+{
+  "revoked": [],
+  "active": [
+    "USER1-KEY-111",
+    "USER2-KEY-222"
+  ]
+}
